@@ -14,6 +14,10 @@ reference audio -> LSTM speaker encoder (d-vector) -> Tacotron (text to mel) -> 
 | WaveRNN integration | not yet implemented |
 | Trained weights | not included |
 
+## Foundations
+    python foundations/word2vec.py     # skip-gram, NumPy
+    python foundations/seq2seq.py      # LSTM encoder-decoder, TensorFlow
+
 ## Setup
     pip install -r requirements.txt
     python tests/smoke.py
