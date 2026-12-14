@@ -37,7 +37,7 @@ def train(text, dim=50, window=2, negatives=5, epochs=3, lr=0.025, seed=0):
             total -= np.log(np.where(labels == 1, p, 1 - p) + 1e-9).sum()
             n += 1
         print(f"epoch {epoch + 1} loss {total / n:.4f}")
-    return list(vocab), W
+    return vocab.tolist(), W
 
 def nearest(word, vocab, W, k=3):
     U = W / np.linalg.norm(W, axis=1, keepdims=True)
